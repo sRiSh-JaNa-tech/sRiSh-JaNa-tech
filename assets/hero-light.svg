@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Srish Jana — Backend &amp; AI/ML Engineer">
+  <defs>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d0d7de" opacity="0.85" />
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="76%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="900" height="220" fill="url(#grid-fade)" />
+    </mask>
+
+    <radialGradient id="ambient-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#4f46e5" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+
+    <linearGradient id="edge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.75" />
+    </linearGradient>
+
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink-cursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes flow-a {
+      0% { stroke-dashoffset: 160; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flow-b {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 160; }
+    }
+    @keyframes ring-breathe {
+      0%, 100% { r: 16; opacity: 0.38; }
+      50% { r: 24; opacity: 0.06; }
+    }
+    @keyframes node-glow {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.45; }
+    }
+
+    .status-dot {
+      animation: pulse-dot 2.8s ease-in-out infinite;
+    }
+    .cursor {
+      animation: blink-cursor 1.15s steps(1, end) infinite;
+    }
+    .packet-a {
+      stroke-dasharray: 20 140;
+      animation: flow-a 3.4s linear infinite;
+    }
+    .packet-b {
+      stroke-dasharray: 16 144;
+      animation: flow-b 4.1s linear infinite;
+    }
+    .packet-c {
+      stroke-dasharray: 18 142;
+      animation: flow-a 4.8s linear infinite;
+    }
+    .core-ring {
+      animation: ring-breathe 3.6s ease-in-out infinite;
+    }
+    .node-pulse-1 {
+      animation: node-glow 3.2s ease-in-out infinite;
+    }
+    .node-pulse-2 {
+      animation: node-glow 3.2s ease-in-out 1.1s infinite;
+    }
+    .node-pulse-3 {
+      animation: node-glow 3.2s ease-in-out 2.2s infinite;
+    }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="220" fill="#ffffff" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#dot-grid)" mask="url(#grid-mask)" />
+    <ellipse cx="705" cy="110" rx="195" ry="120" fill="url(#ambient-glow)" />
+
+    <rect x="44" y="0" width="120" height="2" fill="url(#accent-line)" opacity="0.9" />
+  </g>
+
+  <!-- Card Border -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Left Content -->
+  <g transform="translate(44, 42)">
+    <circle cx="5" cy="5" r="3.5" fill="#0284c7" class="status-dot" />
+    <text x="17" y="9" class="mono" font-size="11.5" font-weight="500" letter-spacing="1.4" fill="#59636e">
+      BACKEND &amp; AI/ML ENGINEER
+    </text>
+
+    <text x="0" y="64" class="sans" font-size="42" font-weight="700" letter-spacing="-1.1" fill="#1f2328">
+      Srish Jana
+    </text>
+
+    <text x="0" y="98" class="sans" font-size="15.5" font-weight="400" fill="#59636e">
+      Distributed systems, low-latency backends, and agentic AI.
+    </text>
+
+    <text x="0" y="138" class="mono" font-size="12" fill="#656d76">
+      <tspan fill="#0284c7">$</tspan>
+      <tspan dx="6" fill="#59636e">B.Tech CSE (AI &amp; ML)</tspan>
+      <tspan dx="10" fill="#d0d7de">·</tspan>
+      <tspan dx="10" fill="#59636e">AWS Certified</tspan>
+      <tspan dx="10" fill="#d0d7de">·</tspan>
+      <tspan dx="10" fill="#59636e">C++ / Python / TypeScript</tspan>
+      <tspan dx="4" fill="#0284c7" class="cursor">_</tspan>
+    </text>
+  </g>
+
+  <!-- Right Graphic: Minimalist Distributed Compute / Agent Topology -->
+  <g transform="translate(595, 24)" aria-hidden="true">
+    <g stroke="#e5e9ef" stroke-width="1.25" fill="none">
+      <line x1="120" y1="86" x2="36"  y2="42" />
+      <line x1="120" y1="86" x2="212" y2="38" />
+      <line x1="120" y1="86" x2="226" y2="128" />
+      <line x1="120" y1="86" x2="46"  y2="138" />
+      <line x1="120" y1="86" x2="132" y2="16" />
+      <line x1="36"  y1="42" x2="132" y2="16" />
+      <line x1="132" y1="16" x2="212" y2="38" />
+      <line x1="212" y1="38" x2="226" y2="128" />
+      <line x1="46"  y1="138" x2="226" y2="128" />
+      <line x1="36"  y1="42" x2="46"  y2="138" />
+    </g>
+
+    <g fill="none" stroke-width="1.6" stroke-linecap="round">
+      <line x1="36"  y1="42"  x2="120" y2="86"  stroke="url(#edge-grad)" class="packet-a" />
+      <line x1="120" y1="86"  x2="212" y2="38"  stroke="url(#edge-grad)" class="packet-b" />
+      <line x1="120" y1="86"  x2="226" y2="128" stroke="url(#edge-grad)" class="packet-c" />
+      <line x1="46"  y1="138" x2="120" y2="86"  stroke="url(#edge-grad)" class="packet-b" />
+      <line x1="132" y1="16"  x2="120" y2="86"  stroke="url(#edge-grad)" class="packet-c" />
+    </g>
+
+    <g>
+      <circle cx="36"  cy="42"  r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" class="node-pulse-1" />
+      <circle cx="132" cy="16"  r="3.5" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" class="node-pulse-2" />
+      <circle cx="212" cy="38"  r="4.5" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" class="node-pulse-3" />
+      <circle cx="226" cy="128" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" class="node-pulse-1" />
+      <circle cx="46"  cy="138" r="4"   fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" class="node-pulse-2" />
+    </g>
+
+    <circle cx="120" cy="86" r="16" fill="none" stroke="#0284c7" stroke-width="1" class="core-ring" />
+    <circle cx="120" cy="86" r="8.5" fill="#ffffff" stroke="url(#accent-line)" stroke-width="2" />
+    <circle cx="120" cy="86" r="3" fill="#0284c7" />
+
+    <text x="144" y="19" class="mono" font-size="9" fill="#8c959f">agent</text>
+    <text x="190" y="149" class="mono" font-size="9" fill="#8c959f">node::04</text>
+    <text x="10"  y="156" class="mono" font-size="9" fill="#8c959f">edge::01</text>
+  </g>
+</svg>
