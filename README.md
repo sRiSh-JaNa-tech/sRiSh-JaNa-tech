@@ -13,6 +13,8 @@
     <a href="mailto:srishjana@gmail.com">Email</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://leetcode.com/u/S-34/">LeetCode</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/sponsors/sRiSh-JaNa-tech">Sponsor</a>
   </p>
 </div>
 
