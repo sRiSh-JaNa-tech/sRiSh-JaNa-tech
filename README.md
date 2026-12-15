@@ -51,9 +51,9 @@ Computer Science undergraduate specializing in **AI & ML** (B.Tech, graduating J
       <code>Python</code> <code>LangGraph</code> <code>llama.cpp</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sRiSh-JaNa-tech/Finance-Ops-Controller">Finance-Ops-Controller</a></strong><br />
-      Autonomous AI financial reconciliation engine with O(1) hash blocking, Platt-scaled calibration, and deterministic rule verifiers.<br /><br />
-      <code>Python</code> <code>AI/ML</code> <code>Systems</code>
+      <strong><a href="https://github.com/sRiSh-JaNa-tech/BITDb">BitDB</a></strong><br />
+      SSD-first columnar vector database with C++17 AVX2 kernels, durable WAL/MVCC, and hybrid BM25 semantic retrieval.<br /><br />
+      <code>C++</code> <code>Python</code> <code>FastAPI</code> <code>AVX2</code>
     </td>
   </tr>
 </table>
